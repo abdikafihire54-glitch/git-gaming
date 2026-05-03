@@ -1,0 +1,4 @@
+full_lesson = "quantum physics"
+part_time = "electromagneics"
+full_classes = part_time + full_classes
+print(full_classes)
